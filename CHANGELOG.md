@@ -1,3 +1,19 @@
+# [3.53.0](https://github.com/sws2apps/sws2apps-api/compare/v3.52.0...v3.53.0) (2026-12-03)
+
+
+### Features
+
+* **deps:** bump @logtail/node from 0.5.8 to 0.5.11 ([a48a695](https://github.com/sws2apps/sws2apps-api/commit/a48a69574e6a44fe3f0b2be98280b432ff1a8ac0))
+* **deps:** bump express and @types/express ([937645b](https://github.com/sws2apps/sws2apps-api/commit/937645b5c60adc84ec6356299696f1bdb1c21e2c))
+* **deps:** bump follow-redirects from 1.16.0 to 1.16.3 ([72cf9e2](https://github.com/sws2apps/sws2apps-api/commit/72cf9e267a788e00d815d1e648336da1e359c0ab))
+* **deps:** bump handlebars from 4.7.9 to 4.7.10 ([ec32377](https://github.com/sws2apps/sws2apps-api/commit/ec3237703ad1c1fcf95255035e41bbdc2e5e1aea))
+* **deps:** bump i18next from 26.4.2 to 26.5.6 ([4af345e](https://github.com/sws2apps/sws2apps-api/commit/4af345ead0319f7f0907c09fbe117a39449c47e3))
+* **deps:** bump nodemailer from 10.0.12 to 10.1.7 ([e482436](https://github.com/sws2apps/sws2apps-api/commit/e4824360bf39f99444d535e0e5e7aa19daab6c35))
+* **deps:** bump proxy-addr from 2.0.7 to 2.0.8 ([6f00245](https://github.com/sws2apps/sws2apps-api/commit/6f002458d7ce9bfdf32480c513547c46d4f43417))
+* **deps:** bump source-map-js from 1.2.1 to 1.2.2 ([57d1ba5](https://github.com/sws2apps/sws2apps-api/commit/57d1ba560c7e9b7dd38b18bb1de9f7272e553c61))
+* **deps:** bump swagger-ui-dist from 5.33.0 to 5.33.1 ([f3f8f89](https://github.com/sws2apps/sws2apps-api/commit/f3f8f899996c69eb7b3131282f53d636a2d8346f))
+* **deps:** upgrade @crowdin/crowdin-api-client from 1.58.0 to 1.60.0 ([01153b9](https://github.com/sws2apps/sws2apps-api/commit/01153b9d09673770e6220956ce9807a5a4b320da))
+
 # [3.52.0](https://github.com/sws2apps/sws2apps-api/compare/v3.51.0...v3.52.0) (2026-10-02)
 
 
