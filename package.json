@@ -99,7 +99,7 @@
 		"@types/nodemailer": "^8.0.2",
 		"@types/nodemailer-express-handlebars": "^4.0.6",
 		"@types/request-ip": "^0.0.41",
-		"@types/sanitize-html": "^2.16.1",
+		"@types/sanitize-html": "^2.16.2",
 		"@types/serve-favicon": "^2.5.7",
 		"@types/supertest": "^7.2.1",
 		"eslint": "^10.13.0",
